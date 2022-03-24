@@ -40,6 +40,6 @@ To do that, click the **DECLINE** button.
 
 <img width="558" alt="Screenshot 2022-03-24 at 18 54 34" src="https://user-images.githubusercontent.com/5161200/159979725-41ce38e4-2490-4349-bb35-c7cbb40cf5f8.png">
 
-If the task is accepted a checkmark is displayed as shown in the following picture.
+If the task is accepted, a checkmark is displayed to other users. This lets the users know, which user has accepted the task.
 
 <img width="564" alt="Screenshot 2022-03-24 at 18 56 43" src="https://user-images.githubusercontent.com/5161200/159980127-ec5e30e9-fa95-4435-af55-8206d36274a0.png">
