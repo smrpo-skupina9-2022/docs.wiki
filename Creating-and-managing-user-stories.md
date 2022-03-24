@@ -28,7 +28,8 @@ You should now see your newly created user story at the bottom (Under existing s
 ![image](https://user-images.githubusercontent.com/32847450/159962329-939d27ab-50fc-487b-aafa-0c0359987ece.png)
 
 Cards in the product backlog will show general information about the user stories. Stories that are part of active sprints will be shown in the left column(TO DO) and will have blue headers, new stories will have grey headers. Completed user stories will be shown in the right column(DONE).
-If you wish to see details of a story or **edit** it click on the button **VIEW DETAILS**. A new modal window should open: 
+If you wish to see details of a story or **edit** it click on the button **VIEW DETAILS**. A new modal window should open:
+
 ![image](https://user-images.githubusercontent.com/32847450/159963566-cc9dbcf5-d31f-47dd-98ec-adf1b9d908b6.png)
 
 Everyone can view the story details, but only product owner and methodology admin can edit its information(time estimate is restricted to methodology admin) or delete the user story which isn't part of an active sprint or isn't already completed. After you are happy with the updated user story details, click the button **SAVE CHANGES** at the bottom of the dialog window to update the story. This button will only show up if there were changes made to the story and by failing to save them you will lose all the updated information.
