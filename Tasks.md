@@ -17,7 +17,7 @@ To create a new task click the **ADD TASK** button. A modal in which the tasks d
 Task has the following fields:
 - **Description**: The description of the task
 - **Time estimation**: Non negative integer
-- **User**: Assigned user. By assigning the user during the creation of the task, user does not yet accept the task. You can read more about the acceptance of the tasks [here]().
+- **User**: Assigned user. By assigning the user during the creation of the task, user does not yet accept the task. You can read more about the acceptance of the tasks [here](#accepting-tasks).
 
 # Editing and deleting tasks
 
