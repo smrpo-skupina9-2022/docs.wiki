@@ -6,3 +6,4 @@ See documentation for different sections:
 - [Creating and managing user stories](https://github.com/smrpo-skupina9-2022/docs/wiki/Creating-and-managing-user-stories)
 - [Tasks](https://github.com/smrpo-skupina9-2022/docs/wiki/Tasks)
 - [Projects](https://github.com/smrpo-skupina9-2022/docs/wiki/Projects)
+- [Sprints](https://github.com/smrpo-skupina9-2022/docs/wiki/Sprints)
