@@ -1,1 +1,35 @@
-TBD
+Below you can find the instructions on how to work with Sprints. 
+Every sprint belongs to a single project.
+
+# Viewing sprints
+
+To view sprints of a project, navigate to the desired Project and scroll down to the Project sprints section
+
+![projectSprints](https://user-images.githubusercontent.com/25990301/160034116-22da67bf-3786-4e30-8b41-73f91d840674.PNG)
+
+To view a specific sprint, click on it in the aforementioned section.
+
+![oneSprint](https://user-images.githubusercontent.com/25990301/160035673-6d342e21-51bd-4e0a-ae0b-be1edb0814ad.PNG)
+
+# Creating a sprint
+
+To create a new sprint, click Add sprint button in the Project sprints section. A new form will appear. 
+
+![createSprint](https://user-images.githubusercontent.com/25990301/160034850-faf3ef7e-235a-4c69-9532-22159928ace1.PNG)
+
+Fill out the following fields:
+
+- Name: name of the sprint
+- Sprint speed: sprint speed
+- Sprint start: sprint start date
+- Sprint end: sprint end date
+
+Click create to confirm.
+
+# Editing a sprint
+
+To edit a sprint, navigate to the desired sprint and click on the Edit button, found in the top right corner.
+Change the desired fields and click Save to confirm changes. You can only edit a sprint that is inactive.
+
+![editSprint](https://user-images.githubusercontent.com/25990301/160035771-da041804-da5c-42a4-8f34-a33e832b56fe.PNG)
+
