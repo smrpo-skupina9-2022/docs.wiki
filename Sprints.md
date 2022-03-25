@@ -13,7 +13,7 @@ To view a specific sprint, click on it in the aforementioned section.
 
 # Creating a sprint
 
-This functionality requires the role of a Methodology Admin.
+This functionality requires the role of a Methodology Admin within the project.
 
 To create a new sprint, click Add sprint button in the Project sprints section. A new form will appear. 
  
@@ -32,7 +32,7 @@ Click create to confirm.
 
 # Editing a sprint
 
-This functionality requires the role of a Methodology Admin.
+This functionality requires the role of a Methodology Admin within the project.
 
 To edit a sprint, navigate to the desired sprint and click on the Edit button, found in the top right corner.
 Change the desired fields and click Save to confirm changes. You can only edit a sprint that is inactive.
