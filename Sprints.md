@@ -9,7 +9,7 @@ To view sprints of a project, navigate to the desired Project and scroll down to
 
 To view a specific sprint, click on it in the aforementioned section.
 
-![oneSprint](https://user-images.githubusercontent.com/25990301/160035673-6d342e21-51bd-4e0a-ae0b-be1edb0814ad.PNG)
+![oneSprint](https://user-images.githubusercontent.com/25990301/160094105-5d2bc86a-32f4-44d3-be6e-9adf893a8856.PNG)
 
 # Creating a sprint
 
@@ -39,3 +39,8 @@ Change the desired fields and click Save to confirm changes. You can only edit a
 
 ![editSprint](https://user-images.githubusercontent.com/25990301/160035771-da041804-da5c-42a4-8f34-a33e832b56fe.PNG)
 
+# Deleting a sprint
+
+This functionality requires the role of a Methodology Admin within the project.
+
+To delete a sprint, navigate to the desired sprint and click on the Delete Sprint button. You can only delete a sprint that is inactive.
