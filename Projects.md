@@ -8,6 +8,9 @@ To view your projects, click Project in the menu, found on the left side.
 
 
 # Creating a project
+
+This functionality requires the role of a system Administrator.
+
 To create a project, click the blue + sign, found in the bottom right corner, and fill out the form that appears. In order for a project to be created, the following fields have to be filled out:
 - Name: name of the project
 - Description: project description
@@ -18,6 +21,8 @@ Click create to confirm.
 ![createProject](https://user-images.githubusercontent.com/25990301/160031582-a17c55ee-c509-415b-9aa4-90603d26e1e5.PNG)
 
 # Editing a project
+
+This functionality requires the role of a system Administrator or a Methodology Admin within the project.
 
 To edit a project, select the project in the Projects tab. The following window will appear.
 
