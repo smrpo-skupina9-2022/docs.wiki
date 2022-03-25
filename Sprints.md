@@ -14,6 +14,7 @@ To view a specific sprint, click on it in the aforementioned section.
 # Creating a sprint
 
 This functionality requires the role of a Methodology Admin.
+
 To create a new sprint, click Add sprint button in the Project sprints section. A new form will appear. 
  
 ![createSprint](https://user-images.githubusercontent.com/25990301/160034850-faf3ef7e-235a-4c69-9532-22159928ace1.PNG)
@@ -25,11 +26,14 @@ Fill out the following fields:
 - Sprint start: sprint start date
 - Sprint end: sprint end date
 
+The sprint must not overlap with any other sprint on the project. 
+
 Click create to confirm.
 
 # Editing a sprint
 
 This functionality requires the role of a Methodology Admin.
+
 To edit a sprint, navigate to the desired sprint and click on the Edit button, found in the top right corner.
 Change the desired fields and click Save to confirm changes. You can only edit a sprint that is inactive.
 
