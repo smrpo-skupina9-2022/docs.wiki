@@ -36,5 +36,20 @@ Everyone can view the story details, but only product owner and methodology admi
 
 ![image](https://user-images.githubusercontent.com/32847450/159966293-55e32a24-e419-45cf-8d6b-3d0c3dfd185f.png)
 
-  
+## Accepting & Rejecting User Stories
+
+At the end of a sprint, user stories from active sprint can be confirmed or rejected by product owner.
+
+- Stories can be rejected at any time during active sprint
+- Stories can be accepted when all story tasks are completed (Note: if story doesn't have any tasks, it **cannot** be completed).
+
+Product owner can accept or reject user story at the bottom of a story card:
+
+<img width="483" alt="Screenshot 2022-04-28 at 19 32 36" src="https://user-images.githubusercontent.com/10084453/165813097-39243f97-c136-4c0a-9aa8-02a7a36e7492.png">
+
+## Commenting on stories
+
+All team members on a project can add comments to created user stories. To add a comment, simply open a story card and post your comment.
+
+<img width="483" alt="Screenshot 2022-04-28 at 19 37 45" src="https://user-images.githubusercontent.com/10084453/165813923-1de45165-7c9c-4f44-bfb8-352354ddb556.png">
 
