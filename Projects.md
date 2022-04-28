@@ -34,3 +34,14 @@ To change users on the project, click the pen sign at the top. A new window will
 ![addUsers](https://user-images.githubusercontent.com/25990301/160033239-6f1522f7-e7ce-4f0b-8422-1d09a1e96bf4.PNG)
 
 Add, edit or remove users on the project by editing the fields. Click Save to confirm.
+
+# Editing project documentation
+
+Currently, Scrumbanize supports only a single rich text file per project for writing user documentation.
+When your documentation grows and cannot be managed in this way anymore, we suggest using an external tool.
+To keep your already written documentation, we provided HTML export of your existing documentation.
+
+Documentation transfer is also possible in the other direction. Your existing documentation can be imported into our system, as long as it is neatly contained in a single HTML file. Simply click `Import` button and upload your documentation.
+
+<img width="1521" alt="Screenshot 2022-04-28 at 20 10 43" src="https://user-images.githubusercontent.com/10084453/165819274-ea8dd27b-a94a-4301-81d6-cb2ae0c2c6ab.png">
+
